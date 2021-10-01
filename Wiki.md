@@ -3,7 +3,7 @@
 * Front-end: [Next.js](https://nextjs.org/), [React.js](https://reactjs.org/), [MUI](https://mui.com/)
 * Back-end: TBD
 
-### ⛰ Naming Conventions
+### ⛰ React Naming Conventions
 * Component: PascalCase
 `const Home = () => {...}`
 * Method: camelCase
@@ -13,3 +13,9 @@
 * Component directory: dash-case `project-list`
 * Event handler function: add prefix **handle** `const handleCloseModal = () => {...}`
 * Props when passing event handler function: add prefix **on** `<Project onCloseModal={...}/>`
+
+### 🐟 GitHub Branching Conventions
+* Feature branch: add prefix **feature-** `feature-add-event-border-color`
+* Bug-fixing branch: add prefix **bug-** `bug-fix-event-list-overflowing`
+
+WIP
