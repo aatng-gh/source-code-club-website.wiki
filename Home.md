@@ -1,7 +1,11 @@
-### SOURCE CODE CLUB WIKI
+## SOURCE CODE CLUB WIKI
 
+### 🚀 Tech Stack
+* Language: JavaScript
+* Front-end: [Next.js](https://nextjs.org/), [React.js](https://reactjs.org/), [MUI](https://mui.com/)
+* Back-end: TBD
 
-#### Naming Conventions
+### ⛰ Naming Conventions
 * Component: PascalCase
 `const Home = () => {...}`
 * Method: camelCase
