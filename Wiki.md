@@ -1,5 +1,3 @@
-## SOURCE CODE CLUB WIKI
-
 ### 🚀 Tech Stack
 * Language: JavaScript
 * Front-end: [Next.js](https://nextjs.org/), [React.js](https://reactjs.org/), [MUI](https://mui.com/)
