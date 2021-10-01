@@ -1,5 +1,5 @@
 ### 🚀 Tech Stack
-* Language: JavaScript
+* Language: [JavaScript](https://www.javascript.com/)
 * Front-end: [Next.js](https://nextjs.org/), [React.js](https://reactjs.org/), [MUI](https://mui.com/)
 * Back-end: TBD
 
