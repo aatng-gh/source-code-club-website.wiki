@@ -22,4 +22,5 @@
 `Feature: Add event border color`
 * Feature branch: add prefix **feature-** `feature-add-event-border-color`
 * Bug-fixing branch: add prefix **bug-** `bug-fix-event-list-overflowing`
-...WIP
+
+... Work-in-progress
